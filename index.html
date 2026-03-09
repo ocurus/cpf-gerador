@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de CPF Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="glass-card">
+        <div class="header">
+            <i class="fas fa-id-card fa-3x"></i>
+            <h1>CPF Generator</h1>
+            <p>Gerador para testes de software</p>
+        </div>
+
+        <div class="display-container">
+            <span id="cpf-resultado">---.---.---- --</span>
+            <button class="copy-btn" onclick="copiarCpf()" title="Copiar">
+                <i class="far fa-copy"></i>
+            </button>
+        </div>
+
+        <button class="main-btn" onclick="gerarNovoCpf()">
+            <span>GERAR NOVO</span>
+            <i class="fas fa-sync-alt"></i>
+        </button>
+
+        <div id="copy-toast">Copiado!</div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
